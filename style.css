@@ -1,0 +1,83 @@
+:root {
+    --bg: #ffffff;
+    --text: #290edb;
+    --card: #f2f2f2;
+}
+
+body.dark {
+    --bg: #121212;
+    --text: #ffffff;
+    --card: #1e1e1e;
+}
+
+body {
+    background-image: url("image1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--text);
+    font-family: Arial, sans-serif;                       
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    position: relative;
+    
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.toggle-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    width: auto;
+    padding: 8px 15px;
+    background: #28a745;
+}
+
+.appointment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete {
+    background: red;
+    padding: 5px 10px;
+    cursor: pointer;
+}
